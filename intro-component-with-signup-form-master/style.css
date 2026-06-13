@@ -123,9 +123,20 @@ form button:hover {
     font-weight: 700;
 }
 
-@media (max-width:675px) {
-body {
+@media (max-width: 480px) {
+  body {
     background-image: url(./images/bg-intro-mobile.png);
-}
-    
+  }
+
+  main {
+    flex-direction: column;
+    padding: 20px;
+    max-width: 400px;
+  }
+
+
+
+  form {
+    max-height: 100%;
+  }
 }
