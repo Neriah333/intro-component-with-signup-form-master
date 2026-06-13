@@ -9,6 +9,11 @@ body {
     background-color: hsl(0, 100%, 74%);
     min-height: 100vh;
     margin: 0;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 main {
@@ -17,6 +22,110 @@ main {
     justify-content: center;
     align-items: center;
     gap: 2rem;
-    min-height: 100vh;
-    margin: 50px;
+    width: 100%;
+    max-width: 1200px; /* Keeps the whole layout from getting too wide */
+    padding: 40px;     /* Safe inner spacing that respects the screen boundary */
+    box-sizing: border-box;
+}
+
+#hero {
+    flex: 1;
+    color: hsl(0, 0%, 100%);
+    line-height: 1.5;
+    
+}
+
+#hero h1,
+#hero p {
+  margin: 0;
+}
+
+#hero h1 {
+  font-weight: 700;
+  font-weight: bolder;
+  margin-bottom: 1rem;
+  max-width: 15ch;
+}
+
+#hero p {
+  font-weight: 400;
+}
+
+
+#login {
+    flex: 1;
+    text-align: center;
+    margin: 30px;
+}
+
+#plans {
+    margin-bottom: 20px;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(248, 32%, 49%);
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 30px;
+    box-shadow: 0px 6px 0px hsl(249, 10%, 26%, 0.2);
+}
+
+#plans span {
+    font-weight: bold;
+}
+
+form {
+    background-color: hsl(0, 0%, 100%);
+    padding: 2rem;
+    border-radius: 5px;
+    width: 100%;
+    max-height: 400px;
+    box-shadow: 0px 6px 0px hsl(249, 10%, 26%, 0.2);
+}
+
+.input {
+    margin: 15px 0;
+    width: 100%;
+}
+
+.input input {
+    width: 100%;           /* Forces input to match the width of .input */
+    box-sizing: border-box; /* Crucial: stops padding/borders from breaking out */
+    padding: 15px 20px;
+    border: 0.5px solid hsl(249, 10%, 26%);
+    border-radius: 5px;
+    
+}
+
+form button {
+    background-color: hsl(154, 59%, 51%);
+    border: 2px solid hsl(154, 59%, 51%);
+    width: 100%; 
+    color: hsl(0, 0%, 100%);
+    text-align: center;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 0px hsl(154, 59%, 90%);
+}
+
+form button:hover {
+    background-color:  hsl(154, 59%, 70%);
+    border: 2px solid hsl(154, 59%, 70%);
+    cursor: pointer;
+}
+
+#terms {
+    color: hsl(249, 10%, 26%, 0.5);
+    font-size: xx-small;
+}
+
+#terms span {
+    color: hsl(0, 100%, 74%);
+    font-weight: 700;
+}
+
+@media (max-width:675px) {
+body {
+    background-image: url(./images/bg-intro-mobile.png);
+}
+    
 }
